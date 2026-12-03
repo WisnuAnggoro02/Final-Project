@@ -1,0 +1,29 @@
+*Sesi Konsultasi Final Project*
+- data types --> pakenya kita category itu harusnya gapapa, itu nunjukin categorical data
+- keputusan tim --> penanganan missing values, apa yg seharusnya dibuang atau apa yg seharusnya dipertahankan? evaporation ngga berperan penting terhadap variable target jadi dibuang, karena korelasinya rendah terhadap varible target. 
+- untuk pengisian missing values:
+sunshine ini tingkat intensitas mataharinya, intensitas areanya harusnya sama semua, pas lagi summer gimana, tanggalnya dibagi per musim di Australia, tanggal itu masuk musim mana, apakah summer? di lokasi yang lain, missal ambil rata-ratanya, kalo ngga wajar ambil lokasi lain, isikan yg kosong pake grouping musiman dan pake rata-rata.
+- isikan yang kosong pake wilayah geografis 
+- cari literatur cuaca di asutralia seperti apa?
+- di australia terdapat 2 musim: musim panas dan musim dingin
+- di Australia itu intensitasnya sama atau ngga?
+- total lokasinya ada berapa? contoh nama kotanya apa?
+- minimum temperature beda-beda, temp3pm agak aneh
+- temperature jam 9 pagi sama jam 3 sore itu bedanya berapa secara rata-rata, misal jam 3 sore salah, ambil nilai tengah dari minimal dan maksimal temperature
+- missal BMKG ambil data temperaturenya kaya gimana, ngambil suhu dari jam berapa?
+- informasi suhu Australia --> https://www.bom.gov.au/climate/dwo/IDCJDW0000.shtml
+- harusnya pake korelasi yg biserial correlation
+- tingkat RainTomorrow per Kategori di takeout aja
+- metodenya pake apa, ada dasarnya ngga, jangan pake metode yang dirasa ngga valid
+- seasonnya darimana? apakah memang benar australia punya 4 season?
+- Encoding --> pilihin dulu variable x nya yang memang relevan terhadap variable target, feature selection dulu sebelum encoding, kalo featurenya kebanyakan kemungkinan akan overfitting, dan saat deployment ke streamlit nanti bakal masukin varible x nya banyak
+- Minimal 5 model --> KNN, decision tree, logistic regression, tapi kalo dari 3 model sudah bagus gapapa 3 model
+- yang imbalance itu atasi dulu imbalancenya, mau di oversampling kah? pake smote
+- setelah splitting, yang training lakukan smote, data testing scalling
+- lebih baik PR AUC untuk yg data imbalanced --> PR AUC selalu menebak kelas minoritas
+- goalsnya apa dulu? mau prediksi cuaca yang akurat? atau mau prediksi machine learning dengan benar bahwa besok hujan?
+- hyperparameter model itu untuk model yang dipilih
+- streamlit --> model disimpen dalam bentuk joblib/pickle, buat kodingan lagi, pikirkan UI/UX nya seperti apa
+- PPT maksimal 15 slide
+- deadline project akhir tanggal 8 desember
+- persentasi di tanggal 11 desember hari jumat
